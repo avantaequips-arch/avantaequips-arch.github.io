@@ -1,14 +1,24 @@
 {
-  "name": "Avanta Equipos",
-  "short_name": "Equipos",
-  "description": "Control y reserva de equipos de medición",
+  "name": "Avanta Equips",
+  "short_name": "Equips",
+  "description": "Control i reserva d'equips de mesura",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#0f5ea8",
   "theme_color": "#0f5ea8",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
   ]
 }
